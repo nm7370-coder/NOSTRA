@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOSTRA</title>
+    <!--my google font-->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap" rel="stylesheet">
+    <!--my css-->
+    <link rel="stylesheet" href="STYLE.CSS">
+    <!--font awesome icon-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+
+<body>
+    <!--navbar section-->
+    <nav class="navbar">
+        <h1>NOSTRA</h1>
+        <div class="navbar-links">
+            <p class="navbar-link"><a href="INDEX.HTML">home</a></p>
+            <p class="navbar-link"><a href="collection.html">collection</a></p>
+            <p class="navbar-link"><a href="contact.html">contact us</a></p>
+        </div>
+        <div class="navbar-menu-toggle" onclick="shownavbar()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+    <div class="side-navbar">
+        <p  style="text-align: right; cursor: pointer;"  onclick="closenavbar()" >
+            <i class="fa-solid fa-xmark"></i>
+        </p>
+        <DIV class="side-navbar-links">
+            <p class="side-navbar-link"><a href="INDEX.HTML">home</a></p>
+            <p class="side-navbar-link"><a href="collection.html">collection</a></p>
+            <p class="side-navbar-link"><a href="contact.html">contact us</a></p>
+        </DIV>
+    </div>
+    <!--header section-->
+    <div class="header">
+        <div>
+            <h1>level up your style</h1>
+            <h1>with our stunning collections</h1>
+            <button class="header button" onclick="goToCollection()">shop now</button>
+        </div>
+        <div>
+            <img src="https://loremflickr.com/500/300/dress" class="headerimage" style="border-radius: 20px;">
+        </div>
+    </div>
+    <!--service section-->
+    <div class="service">
+        <div class="service-container-1">
+            <div>
+                <h2>We Provide Best</h2>
+                <h2>Customer Experience</h2>
+            </div>
+            <div>
+                <p>||We Ensure That Our Customer Have The Best Shopping Experince</p>
+            </div>
+        </div>
+        <div class="service-container-2">
+            <div>
+                <i class="fa-regular fa-face-smile"></i>
+                <h4>Satisfaction Gaurantee</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Perferendis explicabo iure eveniet alias
+                    expedita quas tempora architecto! Earum, ipsam in.</p>
+            </div>
+            <div>
+                <i class="fa-regular fa-face-smile"></i>
+                <h4>New Arrival A Everyday</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Perferendis explicabo iure eveniet alias
+                    expedita quas tempora architecto! Earum, ipsam in.</p>
+            </div>
+            <div>
+                <i class="fa-regular fa-face-smile"></i>
+                <h4>Fast And Free Shipping</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Perferendis explicabo iure eveniet alias
+                    expedita quas tempora architecto! Earum, ipsam in.</p>
+            </div>
+
+        </div>
+
+    </div>
+    <h2 style="padding: 20px;">New Arrival</h2>
+    <div class="new-arrival">
+        <div class="new-arrival-container"><img src="https://loremflickr.com/300/200/dress" alt="Fashionable Photo 1" style="border-radius: 20px;">
+
+
+            <button onclick="goToCollection()">Shop Now<i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+        <div class="new-arrival-container">"<img src="https://loremflickr.com/300/200/fashion"style="border-radius: 20px;"
+                alt="Fashionable Photo 2">
+
+
+            <button onclick="goToCollection()">Shop Now<i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+        <div class="new-arrival-container"><img src="https://loremflickr.com/300/200/casualdress"style="border-radius: 20px;"
+                alt="Fashionable Photo 3">
+
+
+            <button onclick="goToCollection()">Shop Now<i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+        <div class="new-arrival-container"><img src="https://loremflickr.com/300/200/formaldress"style="border-radius: 20px;"
+                alt="Fashionable Photo 4">
+
+
+            <button onclick="goToCollection()">Shop Now<i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </div>
+    <h2 style="padding: 20px;">Most Wanted</h2>
+    <div class="new-arrival">
+        <div class="new-arrival-container"><img src="https://loremflickr.com/300/200/design2" style="border-radius: 20px;" alt="Fashionable Photo 1">
+            <button onclick="goToCollection()">Shop Now<i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+        <div class="new-arrival-container"><img src="https://loremflickr.com/300/200/fancy"style="border-radius: 20px;"
+                alt="Fashionable Photo 2">
+            <button onclick="goToCollection()">Shop Now<i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+        <div class="new-arrival-container"><img src="https://loremflickr.com/300/200/whitedress"style="border-radius: 20px;"
+                alt="Fashionable Photo 3">
+            <button onclick="goToCollection()">Shop Now<i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+        <div class="new-arrival-container"><img src="https://loremflickr.com/300/200/fancydress"style="border-radius: 20px;"
+                alt="Fashionable Photo 4">
+            <button onclick="goToCollection()">Shop Now<i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </div>
+    <!--news-->
+    <div class="news">
+        <h2>Join Our News Letter</h2>
+        <p>signup for our email newsletter for exclusive discounts and updates and more</p>
+        <div><input class="search" type="text" placeholder="enter your email"></div>
+        <div>
+            <button onclick="goToCollection()">Next page<i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </div>
+    <!--footer section-->
+    <div class="footer">
+        <div class="footer-container">
+            <div class="footer-box-1">
+                <h2 class="heading-text">Nostra</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio, laborum cumque dolorem dolore
+                    pariatur nemo?</p>
+                <div>
+                    <i class="fab fa-instagram" style="color: #ffff;"></i>
+                    <i class="fab fa-facebook" style="color: #ffff;"></i>
+                    <i class="fab fa-twitter" style="color: #ffff;"></i>
+                </div>
+            </div>
+        </div>
+        <p>@2025 Nostra.com</p>
+    </div>
+    <script src="INDEX.JS"></script>
+</body>
+
+</html>
